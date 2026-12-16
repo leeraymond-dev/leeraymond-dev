@@ -2,7 +2,7 @@
 
 ```bash
 $ whoami
-lee-raymond: developer building agentic AI and web products
+lee-raymond: developer building with agentic AI and web products
 
 $ cat focus.txt
 🤖 AI agents that plan, use tools and get real work done
